@@ -26,17 +26,26 @@
     "items": [
       {
         "company": "Sportingtech",
-        "role": "Senior Backend Software Engineer",
+        "role": "Senior Backend / Full-Stack Software Engineer",
         "start": "Feb 2026",
         "end": "",
         "location": "Sofia, Bulgaria (Remote)",
-        "description": "Lead backend engineering initiatives for a high-scale white-label iGaming platform, delivering regulatory compliance engines, fraud prevention workflows, and multi-region market expansion.",
+        "description": "Lead backend and full-stack engineering initiatives for a high-scale white-label iGaming platform across Sportsbook, Casino, and regulated Brazilian (.bet.br) markets, delivering unified promotions management, responsible gaming compliance engines, and fraud prevention workflows.",
         "highlights": [
+          "Architected and delivered a unified white-label Promotions Management platform (Java 21/Spring Boot BFF, Quantum PrimeFaces CMS, and Angular 15 player hub), replacing legacy static tables with multi-language card layouts and zero-deploy content updates.",
+          "Engineered core Responsible Gaming Limits modules across signup, post-login mobile gates, and locked daily threshold compliance views with mandatory Terms & Privacy acceptance for federal (.bet.br) gaming mandates.",
           "Integrated automated KYC and identity verification providers (Sumsub, Legitimuz) into user registration flows, mitigating automated bot traffic and ensuring seamless onboarding security.",
-          "Engineered core responsible gaming modules enforcing strict loss thresholds and session-duration limits, ensuring compliance with federal gaming mandates across white-label tenants.",
           "Developed automated Slack incident alerting and monitoring around batch processing jobs validating government-restricted individuals (SIGAP), drastically reducing triage response times for compliance issues."
         ],
-        "tags": ["Java 21", "Spring Boot", "RabbitMQ"]
+        "tags": [
+          "Java 21",
+          "Spring Boot",
+          "Angular 15",
+          "PrimeFaces",
+          "RabbitMQ",
+          "Oracle DB",
+          "PostgreSQL"
+        ]
       },
       {
         "company": "Itaú Unibanco",
@@ -51,7 +60,13 @@
           "Implemented a polyglot persistence strategy using AWS DynamoDB for low-latency operational state retrieval and AWS RDS for relational transactional consistency, paired with AWS Glue ETL jobs for analytical reporting.",
           "Established comprehensive observability and proactive tracing using Datadog, optimizing system bottlenecks, maintaining SLA adherence, and driving operational resilience."
         ],
-        "tags": ["Java", "Kafka", "AWS", "DynamoDB", "Datadog"]
+        "tags": [
+          "Java",
+          "Kafka",
+          "AWS",
+          "DynamoDB",
+          "Datadog"
+        ]
       },
       {
         "company": "Unico IDTech",
@@ -67,7 +82,13 @@
           "Engineered automated proof-of-address verification pipelines for candidate onboarding, eliminating manual data entry, accelerating approval rates, and cutting operational review overhead.",
           "Conducted technical and behavioral interview loops resulting in 6 successful engineering hires, while mentoring peers and earning multiple annual Quality and Merit Recognition awards."
         ],
-        "tags": ["Go", "Angular", "GCP", "MongoDB", "Redis"]
+        "tags": [
+          "Go",
+          "Angular",
+          "GCP",
+          "MongoDB",
+          "Redis"
+        ]
       },
       {
         "company": "Santander Brasil",
@@ -82,7 +103,13 @@
           "Integrated APM observability tooling (Dynatrace) and enterprise DB2 relational data workflows to monitor real-time banking transactions and optimize system availability.",
           "Received the standout ATM Engineering Award for exceptional impact and technical contributions to modernizing ATM self-service software."
         ],
-        "tags": ["Java 11", "Angular", "Oracle DB", "DB2", "Dynatrace"]
+        "tags": [
+          "Java 11",
+          "Angular",
+          "Oracle DB",
+          "DB2",
+          "Dynatrace"
+        ]
       },
       {
         "company": "ABTRA — Brazilian Association of Terminals and Bonded Warehouses",
@@ -96,7 +123,12 @@
           "Built automated ETL workflows and BI reporting pipelines delivering trade statistics, cargo volumes, and bilateral trade indicators directly to port authorities and government agencies.",
           "Maintained and improved mission-critical legacy desktop systems in Visual Basic 6 (VB6), optimizing SQL queries to streamline data retrieval for port logistics."
         ],
-        "tags": ["ASP.NET", "VB6", "SQL", "ETL"]
+        "tags": [
+          "ASP.NET",
+          "VB6",
+          "SQL",
+          "ETL"
+        ]
       }
     ]
   },
@@ -110,7 +142,14 @@
           "Architected a high-concurrency seat reservation engine, implementing optimistic/pessimistic locking mechanisms to eliminate race conditions and prevent double-booking during peak traffic.",
           "Built a digital media gallery module enabling automated photo processing, secure upload workflows, and low-latency asset delivery for attendees."
         ],
-        "tags": ["Distributed Locking", "Concurrency Control", "REST APIs", "Cloud Storage", "PostgreSQL", "Redis"]
+        "tags": [
+          "Distributed Locking",
+          "Concurrency Control",
+          "REST APIs",
+          "Cloud Storage",
+          "PostgreSQL",
+          "Redis"
+        ]
       },
       {
         "name": "Confirm Your Presence (RSVP SaaS)",
@@ -119,24 +158,77 @@
           "Developed an automated guest confirmation platform supporting real-time RSVP tracking, guest-list status analytics, and automated notification triggers.",
           "Designed an intuitive self-service portal handling dynamic plus-one validations and dietary/attendance data collection with high mobile responsiveness."
         ],
-        "tags": ["SaaS Architecture", "Event-Driven Notifications", "REST APIs", "Cloud Hosting", "Clean Architecture"]
+        "tags": [
+          "SaaS Architecture",
+          "Event-Driven Notifications",
+          "REST APIs",
+          "Cloud Hosting",
+          "Clean Architecture"
+        ]
       }
     ]
   },
   "Skills": {
     "title": "Skills",
     "groups": [
-      { "label": "Backend & Core Languages", "items": ["Java (8, 11, 17, 21)", "Go", "Spring Boot", "Spring Cloud"] },
-      { "label": "Databases & Storage", "items": ["PostgreSQL", "MongoDB", "DynamoDB", "Redis", "Oracle DB"] },
-      { "label": "Observability & Practices", "items": ["Datadog", "Dynatrace", "New Relic", "Sentry", "CI/CD", "Git", "Unit & Integration Testing"] },
-      { "label": "Frontend", "items": ["TypeScript", "JavaScript", "Angular", "React"] },
-      { "label": "Languages", "items": ["English (Full Professional)", "Portuguese (Native)"] }
+      {
+        "label": "Backend & Core Languages",
+        "items": [
+          "Java (8, 11, 17, 21)",
+          "Go",
+          "Spring Boot",
+          "Spring Cloud"
+        ]
+      },
+      {
+        "label": "Databases & Storage",
+        "items": [
+          "PostgreSQL",
+          "MongoDB",
+          "DynamoDB",
+          "Redis",
+          "Oracle DB"
+        ]
+      },
+      {
+        "label": "Observability & Practices",
+        "items": [
+          "Datadog",
+          "Dynatrace",
+          "New Relic",
+          "Sentry",
+          "CI/CD",
+          "Git",
+          "Unit & Integration Testing"
+        ]
+      },
+      {
+        "label": "Frontend",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "Angular",
+          "React"
+        ]
+      },
+      {
+        "label": "Languages",
+        "items": [
+          "English (Full Professional)",
+          "Portuguese (Native)"
+        ]
+      }
     ]
   },
   "Education": {
     "title": "Education",
     "items": [
-      { "degree": "B.S. Information Systems", "school": "Catholic University of Santos", "start": "Jan 2016", "end": "Dec 2019" }
+      {
+        "degree": "B.S. Information Systems",
+        "school": "Catholic University of Santos",
+        "start": "Jan 2016",
+        "end": "Dec 2019"
+      }
     ]
   },
   "Contact": {

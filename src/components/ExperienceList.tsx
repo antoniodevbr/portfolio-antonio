@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Tags } from "./Tags";
+import { SportingtechShowcase } from "./SportingtechShowcase";
 
 type Experience = {
   company: string;
@@ -38,6 +39,11 @@ export function ExperienceList() {
               ))}
             </ul>
           )}
+
+          {item.company.toLowerCase().includes("sportingtech") && (
+            <SportingtechShowcase />
+          )}
+
           <Tags items={item.tags} />
         </li>
       ))}
